@@ -1,1 +1,0 @@
-<iframe src="https://docs.google.com/document/d/13xIDsBjlpYP5T6Xh5Mu4nr-tu5T46r3Mhz7bqTzi3wo/pub?embedded=true"></iframe>
